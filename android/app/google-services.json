@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "470860524262",
+    "project_id": "infise-database",
+    "storage_bucket": "infise-database.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:470860524262:android:f881f10ebb5ea675d5a927",
+        "android_client_info": {
+          "package_name": "com.example.infise_apps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW8bBYLIXtd0i25yqTfpesxNWVh1kVOXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
